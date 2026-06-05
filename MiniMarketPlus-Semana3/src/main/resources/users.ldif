@@ -1,0 +1,39 @@
+dn: dc=MiniMarket, dc=com
+objectclass: top
+objectclass: domain
+dc: MiniMarket
+
+dn: ou=people,dc=MiniMarket,dc=com
+objectclass: top
+objectclass: organizationalUnit
+ou: people
+
+dn: uid=user1,ou=people,dc=MiniMarket,dc=com
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: User one
+sn: One
+uid: user1
+userPassword: password1
+
+dn: uid=user2,ou=people,dc=MiniMarket,dc=com
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: User two
+sn: Two
+uid: user2
+userPassword: password1
+
+dn: uid=user3,ou=people,dc=MiniMarket,dc=com
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+cn: User three
+sn: Three
+uid: user3
+userPassword: password1
